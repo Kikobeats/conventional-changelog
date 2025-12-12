@@ -1,0 +1,14 @@
+Generate a changelog from git metadata.
+
+Usage
+  conventional-changelog [options]
+
+Examples
+  conventional-changelog -i CHANGELOG.md -o CHANGELOG.md -r 1   # prepend latest release
+  conventional-changelog -i CHANGELOG.md -o CHANGELOG.md -r 0   # regenerate whole changelog
+  conventional-changelog -i CHANGELOG.md -o /tmp/notes.md -r 1  # write latest release to a different file
+
+Options
+  -i, --infile              Read the CHANGELOG from this file (default: CHANGELOG.md)
+  -o, --outfile             Write the CHANGELOG to this file (default: infile)
+  -r, --release-count       How many releases to generate (default: 1; 0 regenerates everything)
